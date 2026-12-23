@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+report.html
+!firstrunlint/report.html
+.vscode/
+.idea/
+.DS_Store
+/FirstRunLint.zip

@@ -1,0 +1,6 @@
+- id: firstrunlint
+  name: Check first-run file references
+  entry: firstrunlint --tracked .
+  language: python
+  pass_filenames: false
+  always_run: true
